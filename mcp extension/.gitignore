@@ -1,0 +1,14 @@
+out
+node_modules
+.vscode-test/
+*.vsix
+*.d.ts
+
+# Playwright
+test-results/
+playwright-report/
+playwright/.cache/
+
+# Temporary files
+DEMO.md
+sample-mcp-servers.json
